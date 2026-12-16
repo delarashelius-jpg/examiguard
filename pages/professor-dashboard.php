@@ -1,6 +1,6 @@
 <section class="page-heading heading-with-action">
     <div><p class="eyebrow">PROFESSOR WORKSPACE</p><h1>Teaching overview</h1><p class="heading-subtitle">A summary of your classes and assessment work.</p></div>
-    <a class="button button-primary" href="?page=exams#new-exam"><?= icon('plus') ?> Create examination</a>
+    <a class="button button-primary" href="?page=exams#new-quiz"><?= icon('plus') ?> Create quiz</a>
 </section>
 <section class="dashboard-empty-grid" aria-label="Professor dashboard">
     <article class="panel dashboard-empty-card">

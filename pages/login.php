@@ -22,8 +22,8 @@
             <p class="form-message" id="login-message" role="alert" hidden></p>
             <button class="button button-primary button-wide auth-submit" type="submit">Sign in <?= icon('arrow', 'tiny-icon') ?></button>
         </form>
-        <div class="auth-divider"><span>New to ExamiGuard?</span></div>
-        <a class="button button-outline button-wide register-link" href="?page=register">Create a student account</a>
+        <div class="auth-divider"><span>Student access</span></div>
+        <p class="staff-access-note">Student accounts are created by your Professor from the official class list. No public student registration is available.</p>
         <details class="demo-accounts">
             <summary>Explore with a demo account</summary>
             <div class="demo-account-list">

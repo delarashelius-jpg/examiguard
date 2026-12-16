@@ -5,5 +5,5 @@
     <p class="auth-state-copy">Choosing Student, Professor, or Admin does not change your account permissions. Staff workspaces require an active matching Staff Access allowlist entry.</p>
     <div class="verification-callout"><?= icon('info') ?><span>Sign in with the right account or ask an Administrator to review your access.</span></div>
     <a class="button button-primary button-wide" href="?page=login">Go to sign in</a>
-    <a class="auth-text-link" href="?page=register">Student registration</a>
+    <a class="auth-text-link" href="?page=register">Staff registration</a>
 </section>

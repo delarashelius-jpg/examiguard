@@ -7,7 +7,8 @@ $appConfig = require __DIR__ . '/config/app.php';
 $routes = require __DIR__ . '/config/routes.php';
 $demoData = require __DIR__ . '/data/demo-data.php';
 
-$demoExams = $demoData['exams'];
+$demoQuizzes = $demoData['quizzes'];
+$demoExamAssignments = $demoData['examAssignments'];
 $demoStudents = $demoData['students'];
 $demoQuestions = $demoData['questions'];
 $demoIncidents = $demoData['incidents'];

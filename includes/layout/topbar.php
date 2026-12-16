@@ -4,6 +4,9 @@ $notificationPages = ['student' => 'student-notifications', 'professor' => 'prof
 ?>
 <header class="topbar">
     <button class="icon-button mobile-menu" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"><?= icon('menu') ?></button>
+    <?php if ($page === 'monitoring'): ?>
+        <button class="icon-button monitor-nav-toggle" id="monitor-nav-toggle" type="button" aria-label="Hide navigation" aria-controls="sidebar" aria-expanded="true"><?= icon('menu') ?></button>
+    <?php endif; ?>
     <div class="breadcrumb"><span>Workspace</span><?= icon('chevron', 'breadcrumb-chevron') ?><strong><?= e($title) ?></strong></div>
     <div class="topbar-actions">
         <label class="global-search">

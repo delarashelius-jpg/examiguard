@@ -142,9 +142,12 @@ export function initAuth() {
                 tab.classList.toggle('is-active', isSelected);
                 tab.setAttribute('aria-selected', String(isSelected));
             });
-            document.getElementById('student-registration-panel').hidden = selected !== 'student';
-            document.getElementById('professor-registration-panel').hidden = selected !== 'professor';
-            document.getElementById('admin-registration-notice').hidden = selected !== 'admin';
+            const studentPanel = document.getElementById('student-registration-panel');
+            if (studentPanel) studentPanel.hidden = selected !== 'student';
+            const professorPanel = document.getElementById('professor-registration-panel');
+            if (professorPanel) professorPanel.hidden = selected !== 'professor';
+            const adminPanel = document.getElementById('admin-registration-notice');
+            if (adminPanel) adminPanel.hidden = selected !== 'admin';
         });
     });
 

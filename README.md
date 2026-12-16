@@ -45,11 +45,12 @@ Professor and Admin sign-in checks the staff allowlist, which contains all liste
 ## Authentication and role flows
 
 - **Sign in** — One email/password form detects the matching account role and opens its dashboard; password visibility, validation feedback, and password recovery are included.
-- **Student registration** — name, `surname_givenname@plpasig.edu.ph`, `YY-NNNNN`, password confirmation, agreement, and inline “Looks valid” format feedback (format is not enrollment verification).
+- **Student provisioning** — public student registration is disabled. Professors import the official Excel or CSV roster for a class, which becomes the source for student accounts and enrollment.
 - **Professor registration** — staff email must match an active Professor allowlist entry before the simulated verification step.
 - **Admin registration** — closed to public self-registration.
 - **Additional states** — registration complete, email verification pending, forgot/reset password, deactivated account, unauthorized workspace, and sign-in error.
 - **Role workspaces** — separate Student, Professor, and Administrator navigation and dashboards. The Professor workspace includes a dedicated Incident Queue entry. The detected role is checked against the current tab’s simulated role before showing a protected prototype route.
+- **Monitoring and incident review** — Live Monitor and Incident Queue are separate section-first views. Live Monitor shows demo attempts and recent activity; Incident Queue provides severity/status filters and an incident review drawer. Neither view is connected to realtime channels or a backend.
 
 ## Dashboard data
 
@@ -90,6 +91,7 @@ EXAMIGUARD/
 │   ├── join-attempts.php
 │   ├── login-error.php
 │   ├── login.php
+│   ├── incident-queue.php
 │   ├── monitoring.php
 │   ├── my-results.php
 │   ├── notifications.php
@@ -121,7 +123,7 @@ EXAMIGUARD/
 - `assets/js/services/auth-service.js` owns the simulated browser-session authentication and form flows; it is not production authentication.
 - `assets/js/services/api-client.js` provides a reusable JSON HTTP/CRUD boundary for a future API. It has no endpoint configured and does not access a database.
 - `assets/js/app.js` handles shared page interactions; `assets/js/ui/form-feedback.js` provides reusable form feedback.
-- `pages/` contains the role pages and authentication-state templates; `assets/css/styles.css` contains the responsive design system and page styles.
+- `pages/` contains the role pages and authentication-state templates; `monitoring.php` is the section-gated live monitor and `incident-queue.php` is the separate section-gated incident review workflow. `assets/css/styles.css` contains the responsive design system and page styles.
 
 ## More UI interactions
 

@@ -77,14 +77,10 @@ $displayName = $role === 'student' ? 'Alex Reyes' : ($role === 'professor' ? 'An
         <?php endforeach; ?>
     </nav>
     <div class="sidebar-spacer"></div>
-    <div class="integrity-card">
-        <div class="integrity-icon"><?= icon('spark') ?></div>
-        <a href="?page=<?= e($role === 'student' ? 'student-dashboard' : ($role === 'professor' ? 'monitoring' : 'incident-oversight')) ?>">Integrity at a glance <?= icon('arrow', 'tiny-icon') ?></a>
-    </div>
     <div class="profile-link">
         <span class="avatar avatar-navy" data-user-initials><?= initials($displayName) ?></span>
         <span class="profile-copy"><strong data-user-name><?= e($displayName) ?></strong><small><?= e($roleLabels[$role]) ?></small></span>
-        <button class="icon-button signout-button" type="button" data-signout aria-label="Sign out"><?= icon('external') ?></button>
+        <button class="icon-button signout-button" type="button" data-signout aria-label="Sign out"><?= icon('logout') ?></button>
     </div>
 </aside>
 <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="Close navigation"></button>
